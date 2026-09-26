@@ -3,8 +3,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.20.8/assets/logo-dark.svg">
-  <img src="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.20.8/assets/logo-light.svg" width="140" alt="배추김치 모자를 쓴 김치 항아리 캐릭터입니다">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.21.0/assets/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.21.0/assets/logo-light.svg" width="140" alt="배추김치 모자를 쓴 김치 항아리 캐릭터입니다">
 </picture>
 
 # kimchi-claude
@@ -26,8 +26,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.20.8/assets/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.20.8/assets/hero-light.svg" width="100%" alt="같은 리뷰 질문에 플러그인을 끄고 켜서 받은 실제 답변입니다. 끈 쪽은 계약이 얇다는 직역을 쓰고, 켠 쪽은 결합도와 영향 범위라는 표준 용어를 씁니다">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.21.0/assets/hero-dark.svg">
+  <img src="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.21.0/assets/hero-light.svg" width="100%" alt="같은 리뷰 질문에 플러그인을 끄고 켜서 받은 실제 답변입니다. 끈 쪽은 계약이 얇다는 직역을 쓰고, 켠 쪽은 결합도와 영향 범위라는 표준 용어를 씁니다">
 </picture>
 
 <sub>두 답변은 지어낸 예가 아닙니다. <code>tests/fixtures/</code>에 보관한 실제 답변에서 발췌했고, 린터 점수도 <code>npm run score</code>로 낸 값 그대로입니다.</sub>
@@ -106,8 +106,8 @@
 플러그인은 두 층으로 나뉘고, 두 층의 원칙이 정반대입니다.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.20.8/assets/layers-dark.svg">
-  <img src="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.20.8/assets/layers-light.svg" width="100%" alt="플러그인의 두 층입니다. 왼쪽 말투 층은 규칙표로 출력 스타일을 만들어 시스템 프롬프트에 넣고, 훅이 산출물을 검사합니다. 오른쪽은 필요할 때만 여는 한국 개발 지식 스킬 다섯 개입니다">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.21.0/assets/layers-dark.svg">
+  <img src="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.21.0/assets/layers-light.svg" width="100%" alt="플러그인의 두 층입니다. 왼쪽 말투 층은 규칙표로 출력 스타일을 만들어 시스템 프롬프트에 넣고, 훅이 산출물을 검사합니다. 오른쪽은 필요할 때만 여는 한국 개발 지식 스킬 다섯 개입니다">
 </picture>
 
 말투는 매 문장에 적용돼야 해서 모델이 부를지 말지 판단하게 둘 수 없습니다. 그래서 스킬이
@@ -121,10 +121,10 @@
 <!-- kimchi:counts -->
 | 갈래 | 개수 | 누가 막나 |
 |---|---|---|
-| 치환 | 348 | 린터가 잡고, `KIMCHI_AUTOFIX=1`이면 바로 고칩니다 |
-| 정규식 | 248 | 린터가 잡아서 알려 줍니다 |
-| 프롬프트 | 110 | 문자열로는 못 잡아서 출력 스타일로만 막습니다 |
-| **합계** | **706** | 그중 48개가 출력 스타일 본문에 들어갑니다 |
+| 치환 | 360 | 린터가 잡고, `KIMCHI_AUTOFIX=1`이면 바로 고칩니다 |
+| 정규식 | 259 | 린터가 잡아서 알려 줍니다 |
+| 프롬프트 | 111 | 문자열로는 못 잡아서 출력 스타일로만 막습니다 |
+| **합계** | **730** | 그중 48개가 출력 스타일 본문에 들어갑니다 |
 
 스킬은 설명 5개, 모두 1531자만 늘 컨텍스트에 있습니다. 본문은 그 일을 할 때만 열립니다.
 <!-- /kimchi:counts -->
@@ -168,8 +168,8 @@
 가지를 판정하고, 차단과 경고가 함께 걸리면 차단이 우선합니다.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.20.8/assets/guard-dark.svg">
-  <img src="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.20.8/assets/guard-light.svg" width="100%" alt="훅이 개입하는 세 장면입니다. 영어 저장소에서는 커밋을 영어로 쓰라고 안내하고, 주민등록번호가 든 파일 쓰기는 막고, 어색한 커밋 메시지에는 고칠 표현을 알려 줍니다">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.21.0/assets/guard-dark.svg">
+  <img src="https://raw.githubusercontent.com/SungJun1217/kimchi-claude/v0.21.0/assets/guard-light.svg" width="100%" alt="훅이 개입하는 세 장면입니다. 영어 저장소에서는 커밋을 영어로 쓰라고 안내하고, 주민등록번호가 든 파일 쓰기는 막고, 어색한 커밋 메시지에는 고칠 표현을 알려 줍니다">
 </picture>
 
 <p align="center"><sub>그림 속 메시지는 훅에 합성 입력을 넣어서 받은 실제 출력입니다.</sub></p>
